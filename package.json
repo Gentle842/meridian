@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "preinstall": "node scripts/check-version.js",
-    "dev": "turbo run dev",
-    "build": "turbo run build",
+    "dev": "node init && turbo run dev",
+    "build": "node init && turbo run build",
     "test": "turbo run test",
     "coverage": "turbo run coverage",
     "lint": "turbo run lint",
@@ -24,6 +24,7 @@
     "bundle:check": "pnpm --filter @meridian/web bundle:check",
     "write:deployment-manifest": "tsx scripts/write-deployment-manifest.ts",
     "keeper:doctor": "tsx scripts/keeper-doctor.ts",
+    "treasury:report": "tsx --tsconfig scripts/tsconfig.treasury-report.json scripts/treasury-report.ts",
     "generate:bindings": "tsx scripts/generate-bindings.ts",
     "audit:js": "tsx scripts/check-audit.ts",
     "license:check": "tsx scripts/check-licenses.ts",
