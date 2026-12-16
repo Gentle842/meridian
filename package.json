@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "preinstall": "node scripts/check-version.js",
-    "dev": "turbo run dev",
-    "build": "turbo run build",
+    "dev": "node init && turbo run dev",
+    "build": "node init && turbo run build",
     "test": "turbo run test",
     "coverage": "turbo run coverage",
     "lint": "turbo run lint",
@@ -54,7 +54,8 @@
     "overrides": {
       "katex": ">=0.18.2",
       "cross-spawn": ">=7.1.1",
-      "tar": ">=8.0.0"
+      "tar": ">=8.0.0",
+      "vite@<6.0.0": "6.4.6"
     }
   }
 }
